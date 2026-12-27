@@ -13,17 +13,17 @@
   <circle cx="928" cy="242" r="8" fill="#B9B3D8"/>
   <g font-family="Arial, sans-serif">
     <text x="68" y="88" font-size="76" font-weight="700" fill="#164E4A">Eng Jeilani</text>
-    <text x="72" y="126" font-size="32" fill="#526765">Full-Stack Developer · Data Analyst</text>
-    <text x="72" y="160" font-size="32" fill="#526765">System Analyst · IT Trainer</text>
-    <g font-size="27" font-weight="600" text-anchor="middle" fill="#FFFFFF">
-      <rect x="70" y="180" width="330" height="42" rx="21" fill="#164E4A"/>
-      <text x="235" y="208">Full-Stack Developer</text>
-      <rect x="418" y="180" width="210" height="42" rx="21" fill="#164E4A"/>
-      <text x="523" y="208">Data Analyst</text>
-      <rect x="70" y="232" width="250" height="42" rx="21" fill="#164E4A"/>
-      <text x="195" y="260">System Analyst</text>
-      <rect x="348" y="232" width="170" height="42" rx="21" fill="#164E4A"/>
-      <text x="433" y="260">IT Trainer</text>
+    <text x="72" y="132" font-size="38" fill="#526765">Full-Stack Developer · Data Analyst</text>
+    <text x="72" y="174" font-size="38" fill="#526765">System Analyst · IT Trainer</text>
+    <g font-size="31" font-weight="600" text-anchor="middle" fill="#FFFFFF">
+      <rect x="70" y="190" width="370" height="44" rx="22" fill="#164E4A"/>
+      <text x="255" y="219">Full-Stack Developer</text>
+      <rect x="458" y="190" width="230" height="44" rx="22" fill="#164E4A"/>
+      <text x="573" y="219">Data Analyst</text>
+      <rect x="70" y="244" width="280" height="44" rx="22" fill="#164E4A"/>
+      <text x="210" y="273">System Analyst</text>
+      <rect x="370" y="244" width="200" height="44" rx="22" fill="#164E4A"/>
+      <text x="470" y="273">IT Trainer</text>
     </g>
   </g>
 </svg>
