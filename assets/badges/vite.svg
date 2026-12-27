@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="36" viewBox="0 0 170 36" role="img" aria-labelledby="title">
+  <title id="title">Vite</title>
+  <rect width="170" height="36" rx="5" fill="#164E4A"/>
+  <path d="M18 5 8 19h8l-3 12 12-16h-8l3-10z" fill="#C5E86C" stroke="#F5F1E8" stroke-linejoin="round" stroke-width="1"/>
+  <text x="36" y="23" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Vite</text>
+</svg>

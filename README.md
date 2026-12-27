@@ -18,14 +18,14 @@ Based in Mogadishu, Somalia; I speak Somali and English.
 
 ## Tech stack
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-164E4A?style=for-the-badge&logo=postgresql&logoColor=white)
-![Express](https://img.shields.io/badge/Express-164E4A?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-164E4A?style=for-the-badge&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-164E4A?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-164E4A?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-164E4A?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-164E4A?style=for-the-badge&logo=vite&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-164E4A?style=for-the-badge&logo=prisma&logoColor=white)
+![PostgreSQL](assets/badges/postgresql.svg)
+![Express](assets/badges/express.svg)
+![React](assets/badges/react.svg)
+![Node.js](assets/badges/nodejs.svg)
+![TypeScript](assets/badges/typescript.svg)
+![Tailwind CSS](assets/badges/tailwind.svg)
+![Vite](assets/badges/vite.svg)
+![Prisma](assets/badges/prisma.svg)
 
 ## Featured projects
 
@@ -48,8 +48,8 @@ Building toward a career in **Cloud Security Engineering**.
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-164E4A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faarah-ahmed-82180a30b/)
-[![Email](https://img.shields.io/badge/Email-164E4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:engjeilani@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-164E4A?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/252619580699)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/faarah-ahmed-82180a30b/)
+[![Email](assets/badges/email.svg)](mailto:engjeilani@gmail.com)
+[![WhatsApp](assets/badges/whatsapp.svg)](https://wa.me/252619580699)
 
 Phone: [+252 610 994942](tel:+252610994942)

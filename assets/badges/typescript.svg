@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="36" viewBox="0 0 170 36" role="img" aria-labelledby="title">
+  <title id="title">TypeScript</title>
+  <rect width="170" height="36" rx="5" fill="#164E4A"/>
+  <rect x="7" y="7" width="22" height="22" rx="2" fill="#C5E86C"/>
+  <text x="9" y="23" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#164E4A">TS</text>
+  <text x="36" y="23" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">TypeScript</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="36" viewBox="0 0 170 36" role="img" aria-labelledby="title">
+  <title id="title">Tailwind CSS</title>
+  <rect width="170" height="36" rx="5" fill="#164E4A"/>
+  <g fill="none" stroke="#C5E86C" stroke-linecap="round" stroke-width="2.4">
+    <path d="M7 15c3-5 7-5 10 0s7 5 10 0"/>
+    <path d="M7 22c3-5 7-5 10 0s7 5 10 0"/>
+  </g>
+  <text x="36" y="23" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Tailwind CSS</text>
+</svg>

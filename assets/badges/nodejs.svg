@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="36" viewBox="0 0 170 36" role="img" aria-labelledby="title">
+  <title id="title">Node.js</title>
+  <rect width="170" height="36" rx="5" fill="#164E4A"/>
+  <path d="m18 6 10 5.8v12.4L18 30l-10-5.8V11.8z" fill="none" stroke="#C5E86C" stroke-width="1.8"/>
+  <text x="12" y="21" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#FFFFFF">JS</text>
+  <text x="36" y="23" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Node.js</text>
+</svg>
