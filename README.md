@@ -44,7 +44,7 @@ Based in Mogadishu, Somalia; I speak Somali and English.
 
 ## Current focus
 
-Building toward a career in **Cloud Security Engineering**.
+Building toward a career in Data Science and Machine Learning.
 
 ## Contact
 
